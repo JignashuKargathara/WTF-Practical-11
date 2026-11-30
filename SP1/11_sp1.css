@@ -1,0 +1,69 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+}
+
+/* Homepage Banner */
+.hero {
+    background-color: #dceeff;
+    padding: 80px 20px !important;
+}
+
+/* Event Images */
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Event Cards */
+.card {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* About Section */
+.about {
+    background-color: #e8f1ff;
+}
+
+/* Registration Form */
+.form-box {
+    max-width: 500px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+    .hero {
+        padding: 50px 15px !important;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .form-box {
+        padding: 15px;
+    }
+
+    .card img {
+        height: 180px;
+    }
+}

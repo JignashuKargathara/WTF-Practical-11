@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Management</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="11_sp1.css">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">College Events</a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#events">Events</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#register">Register</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Homepage Banner -->
+<section id="home" class="hero text-center p-5">
+    <div class="container">
+        <h1 class="text-4xl font-bold text-primary">
+            Welcome to College Events 2026
+        </h1>
+
+        <p class="mt-3 text-lg">
+            Discover, Participate and Celebrate!
+        </p>
+
+        <a href="#events" class="btn btn-primary mt-3">
+            Explore Events
+        </a>
+    </div>
+</section>
+
+<!-- Upcoming Events -->
+<section id="events" class="container my-5">
+    <h2 class="text-3xl font-bold text-center mb-4">
+        Upcoming Events
+    </h2>
+
+    <div class="row">
+
+        <!-- Event 1 -->
+        <div class="col-12 col-md-4 mb-4">
+            <div class="card shadow h-100">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500"
+                class="card-img-top" alt="Cultural Festival">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Cultural Fest</h5>
+                    <p class="card-text">
+                        Enjoy music, dance and cultural performances.
+                    </p>
+                    <p class="text-primary fw-bold">Date: 15 December 2026</p>
+
+                    <a href="#register" class="btn btn-primary">
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="col-12 col-md-4 mb-4">
+            <div class="card shadow h-100">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500"
+                class="card-img-top" alt="Technical Event">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Tech Fest</h5>
+                    <p class="card-text">
+                        Participate in coding competitions and quizzes.
+                    </p>
+                    <p class="text-primary fw-bold">Date: 20 December 2026</p>
+
+                    <a href="#register" class="btn btn-primary">
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="col-12 col-md-4 mb-4">
+            <div class="card shadow h-100">
+                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=500"
+                class="card-img-top" alt="Sports Event">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">Sports Day</h5>
+                    <p class="card-text">
+                        Show your talent in various sports activities.
+                    </p>
+                    <p class="text-primary fw-bold">Date: 25 December 2026</p>
+
+                    <a href="#register" class="btn btn-primary">
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about text-center p-5">
+    <div class="container">
+        <h2 class="text-3xl font-bold mb-3">About Us</h2>
+
+        <p class="text-lg">
+            Our College Event Management Website provides information
+            about various college events, cultural programs, technical
+            competitions and sports activities. Students can explore
+            events and register easily.
+        </p>
+    </div>
+</section>
+
+<!-- Registration Form -->
+<section id="register" class="container my-5">
+    <h2 class="text-3xl font-bold text-center mb-4">
+        Event Registration
+    </h2>
+
+    <div class="form-box mx-auto">
+        <form id="registrationForm">
+
+            <div class="mb-3">
+                <label class="form-label">Student Name</label>
+                <input type="text" id="studentName"
+                class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" id="email"
+                class="form-control" placeholder="Enter your email" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Select Event</label>
+
+                <select id="eventName" class="form-select" required>
+                    <option value="">Choose an event</option>
+                    <option value="Cultural Fest">Cultural Fest</option>
+                    <option value="Tech Fest">Tech Fest</option>
+                    <option value="Sports Day">Sports Day</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Submit Registration
+            </button>
+
+        </form>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="container my-5 text-center">
+    <h2 class="text-3xl font-bold mb-3">Contact Us</h2>
+
+    <p>Email: collegeevents@gmail.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Address: College Campus, Gujarat, India</p>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+    <p class="mb-0">
+        © 2026 College Event Management. All Rights Reserved.
+    </p>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="11_sp1.js"></script>
+
+</body>
+</html>
