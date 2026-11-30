@@ -1,0 +1,90 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+}
+
+/* Home Section */
+.hero {
+    background-color: #dceeff;
+    padding: 80px 20px !important;
+}
+
+/* About Section */
+.about-box {
+    max-width: 800px;
+    margin: auto;
+    padding: 25px;
+}
+
+/* Skills Section */
+.skills-section {
+    background-color: #e5f0ff;
+}
+
+.skill-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    transform: scale(1.05);
+}
+
+/* Project Cards */
+.card {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: #e5f0ff;
+}
+
+.contact-box {
+    max-width: 500px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 50px 15px !important;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .contact-box {
+        padding: 15px;
+    }
+
+    .skill-box {
+        padding: 15px;
+    }
+
+}
