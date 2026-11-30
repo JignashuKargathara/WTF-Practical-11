@@ -1,0 +1,65 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fffaf5;
+}
+
+/* Homepage Banner */
+.hero {
+    background-color: #ffe5d0;
+    padding: 80px 20px !important;
+}
+
+/* Food Categories */
+.category-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.category-box:hover {
+    transform: scale(1.05);
+    background-color: #fff0e5;
+}
+
+/* Food Images */
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Promotional Banner */
+.promo {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+    .hero {
+        padding: 50px 15px !important;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .category-box {
+        padding: 15px;
+    }
+
+    .category-box h4 {
+        font-size: 16px;
+    }
+}
